@@ -76,10 +76,6 @@ code, kbd { font-family: var(--mono); font-size: 0.88em; background: var(--field
 .brand-mark { width: 30px; height: 30px; color: var(--brand); flex: none; }
 .bm-line { fill: none; stroke: var(--on-brand); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .bm-fill { fill: var(--on-brand); }
-.labs { display: flex; gap: 2px; }
-.labs a { color: var(--ink); text-decoration: none; padding: 8px 12px; border-radius: 8px; font-size: 16px; }
-.labs a:hover { background: var(--field); }
-.labs a[aria-current="page"] { background: var(--field-2); color: var(--brand); font-weight: 700; }
 .icon-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; flex: none; }
 .icon-btn:hover { background: var(--field); }
 .ic { width: 20px; height: 20px; flex: none; }
@@ -201,8 +197,6 @@ details li { margin-bottom: 6px; }
 }
 @media (max-width: 520px) {
   .lede { font-size: 17px; }
-  .labs a { padding: 8px 9px; }
-  .brand span { display: none; }
   .pick { flex-basis: 100%; }
   .toolbar-in .btn { flex: 1 1 auto; justify-content: center; }
   .pct { font-size: 40px; }
