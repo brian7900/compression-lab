@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Compression Lab: Lossless Compression</title>
+<meta name="description" content="Compress songs, rhymes and tongue twisters by finding repeated patterns. A lossless text compression lab for AP Computer Science Principles.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="./">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M5 16h7M9 12.5l3.5 3.5L9 19.5M27 16h-7M23 12.5L19.5 16l3.5 3.5" class="bm-line"/><rect x="14.6" y="8" width="2.8" height="16" rx="1.4" class="bm-fill"/></svg>
+      <span>Compression Lab</span>
+    </a>
+    <button id="theme-btn" class="icon-btn" type="button"><span class="sr-only">Change theme</span></button>
+  </div>
+</header>
+
+<div id="content-errors" class="content-errors" role="alert" hidden></div>
+
+<main id="main">
+  <section class="head">
+    <div class="head-in">
+      <p class="eyebrow">AP CSP · Digital Information</p>
+      <h1>Lossless Compression</h1>
+      <p class="lede">Find patterns that repeat. Type each one into the dictionary, and a symbol replaces it everywhere in the text. How small can you make the text, while still being able to rebuild every character of it?</p>
+    </div>
+  </section>
+
+  <section class="toolbar" aria-label="Choose a text">
+    <div class="toolbar-in">
+      <label class="pick" for="text-select"><span>Text</span>
+        <select id="text-select"></select>
+      </label>
+      <button id="write-btn" class="btn" type="button">Write your own</button>
+      <button id="clear-btn" class="btn btn-quiet" type="button">Clear dictionary</button>
+    </div>
+  </section>
+
+  <section class="lab" aria-label="Compression lab">
+    <div class="panel text-panel">
+      <div class="panel-head">
+        <h2 id="text-head">Compressed text</h2>
+        <p class="source muted" id="text-source"></p>
+      </div>
+      <div class="compressed" id="compressed" aria-labelledby="text-head"></div>
+      <p class="legend muted"><span class="legend-sp"><span class="sp"> </span> space</span><span class="legend-nl"><span class="nl"></span> line break</span><span><span class="sym">★</span> symbol</span><span class="muted">Each one is 1 byte.</span></p>
+    </div>
+
+    <div class="panel score-panel" aria-live="polite" aria-atomic="true" id="score">
+      <div class="score-main">
+        <p class="pct-label">Compression</p>
+        <p class="pct" id="pct">0%</p>
+        <p class="best" id="best"></p>
+      </div>
+      <div class="score-bars">
+        <div class="bar-row">
+          <span class="bar-label">Original</span>
+          <span class="bar"><span class="seg seg-orig" id="bar-orig"></span></span>
+          <span class="bar-num" id="num-orig"></span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Compressed</span>
+          <span class="bar"><span class="seg seg-text" id="bar-text"></span><span class="seg seg-dict" id="bar-dict"></span></span>
+          <span class="bar-num" id="num-total"></span>
+        </div>
+        <p class="sum" id="sum"></p>
+      </div>
+    </div>
+
+    <div class="panel dict-panel">
+      <div class="panel-head">
+        <h2>Dictionary</h2>
+        <button id="nl-btn" class="btn btn-small" type="button" title="Put a line break in the entry you're typing"><span class="nl-mark">↵</span> Line break</button>
+      </div>
+      <ol class="dict" id="dict"></ol>
+      <div class="dict-foot">
+        <button id="add-btn" class="btn btn-small" type="button">+ Add entry</button>
+        <span class="muted small" id="dict-count"></span>
+      </div>
+      <p class="muted small tip">Press <kbd>Enter</kbd> for a new entry. Click a symbol to put it inside the entry you're typing.</p>
+    </div>
+  </section>
+
+  <section class="help">
+    <div class="help-in">
+      <details>
+        <summary>How is this scored?</summary>
+        <ul>
+          <li>Every letter, space, punctuation mark and line break in the text is <strong>1 byte</strong>. So is every symbol.</li>
+          <li>Every dictionary entry costs its length <strong>+ 1 byte</strong>. The extra byte marks where one entry ends and the next begins.</li>
+          <li>The dictionary counts because whoever receives your message needs it to rebuild the original. <strong>Total = compressed text + dictionary.</strong></li>
+          <li><strong>Compression = (original − total) ÷ original.</strong> A negative number means your version is bigger than the original.</li>
+          <li>Next to each entry you'll see how many times it was found and how many bytes it saves after paying for its own space in the dictionary.</li>
+          <li>Capital letters matter: <code>The</code> and <code>the</code> are different, so the original can always be rebuilt exactly. That's what makes this compression <strong>lossless</strong>.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Stuck? Strategies to try</summary>
+        <ul>
+          <li>Look for repeated words, then for whole repeated phrases. Longer patterns save more.</li>
+          <li>Include the spaces: <code>the </code> with its space can save more than <code>the</code>.</li>
+          <li>Parts of words repeat too, like <code>ing</code> or <code>tt</code>.</li>
+          <li>Put a symbol inside another entry: click the symbol while you're typing.</li>
+          <li>Order matters. Entries work from top to bottom.</li>
+          <li>An entry that's found only once always makes things worse. Can you explain why?</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p id="save-note">Your work is saved only in this browser. Nothing is sent anywhere.</p>
+    <button id="reset-btn" type="button" class="btn btn-small btn-quiet">Reset my progress</button>
+  </div>
+</footer>
+
+<dialog id="write-dialog" class="dialog" aria-labelledby="write-title">
+  <form method="dialog" id="write-form">
+    <h2 id="write-title">Write your own text</h2>
+    <p class="muted small">Type or paste up to 5,000 characters. Try one you think will be easy to compress, and one you think will be hard.</p>
+    <textarea id="write-text" rows="10" maxlength="5000" spellcheck="false" aria-labelledby="write-title"></textarea>
+    <div class="dialog-btns">
+      <button value="cancel" class="btn btn-quiet" type="submit" formnovalidate>Cancel</button>
+      <button value="use" class="btn btn-primary" type="submit" id="write-use">Use this text</button>
+    </div>
+  </form>
+</dialog>
+
+<noscript><p class="noscript">The Compression Lab needs JavaScript turned on.</p></noscript>
+</body>
+</html>

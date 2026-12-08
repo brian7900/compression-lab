@@ -1,0 +1,199 @@
+# Texts students can compress on the Lossless Compression page.
+#
+# To add a text: copy one whole block, from "- title:" down to the end of its
+# text, paste it where you want it in the list, and change the words.
+# Keep the indentation exactly the same (spaces, never tabs).
+#
+#   title:  the name in the drop-down menu
+#   source: a short note shown above the text (who wrote it)
+#   text:   the words, after "|" on the lines below, indented like the others
+#
+# Every letter, space, punctuation mark and line break counts as 1 byte.
+# Only use texts that are in the public domain or that you wrote yourself,
+# because this page is public.
+
+texts:
+  - title: Pease Porridge
+    source: Traditional nursery rhyme
+    text: |
+      Pease porridge hot,
+      Pease porridge cold,
+      Pease porridge in the pot,
+      Nine days old.
+      Some like it hot,
+      Some like it cold,
+      Some like it in the pot,
+      Nine days old.
+
+  - title: She Sells Seashells
+    source: Traditional tongue twister
+    text: |
+      She sells seashells on the seashore.
+      The shells she sells are seashells, I'm sure.
+      So if she sells seashells on the seashore,
+      Then I'm sure she sells seashore shells.
+
+  - title: Twinkle, Twinkle, Little Star
+    source: Jane Taylor, 1806
+    text: |
+      Twinkle, twinkle, little star,
+      How I wonder what you are!
+      Up above the world so high,
+      Like a diamond in the sky.
+      Twinkle, twinkle, little star,
+      How I wonder what you are!
+
+  - title: The Woodchuck
+    source: Traditional tongue twister
+    text: |
+      How much wood would a woodchuck chuck
+      if a woodchuck could chuck wood?
+      A woodchuck would chuck as much wood
+      as a woodchuck could chuck
+      if a woodchuck could chuck wood.
+
+  - title: Random Letters and Numbers
+    source: Typed at random
+    text: |
+      qzv7 Lmx2 rpTk 9bwe Jyq4 xcN8 hgv1 Zkp6
+      wdr3 tbQ5 Fne0 ujs9 mKa2 yLo7 cvx4 Pqh1
+
+  - title: Peter Piper
+    source: Traditional tongue twister, 1813
+    text: |
+      Peter Piper picked a peck of pickled peppers.
+      A peck of pickled peppers Peter Piper picked.
+      If Peter Piper picked a peck of pickled peppers,
+      Where's the peck of pickled peppers Peter Piper picked?
+
+  - title: Old MacDonald
+    source: Traditional song
+    text: |
+      Old MacDonald had a farm, E-I-E-I-O.
+      And on his farm he had a cow, E-I-E-I-O.
+      With a moo moo here and a moo moo there,
+      Here a moo, there a moo, everywhere a moo moo.
+      Old MacDonald had a farm, E-I-E-I-O.
+      And on his farm he had a duck, E-I-E-I-O.
+      With a quack quack here and a quack quack there,
+      Here a quack, there a quack, everywhere a quack quack.
+      Old MacDonald had a farm, E-I-E-I-O.
+
+  - title: A Tutor Who Tooted the Flute
+    source: Carolyn Wells, 1902
+    text: |
+      A tutor who tooted the flute
+      Tried to tutor two tooters to toot.
+      Said the two to the tutor,
+      "Is it harder to toot, or
+      To tutor two tooters to toot?"
+
+  - title: Karel Climbs the Stairs
+    source: Karel code, written for this page
+    text: |
+      move();
+      turnLeft();
+      move();
+      turnLeft();
+      turnLeft();
+      turnLeft();
+      move();
+      putBall();
+      turnLeft();
+      move();
+      turnLeft();
+      turnLeft();
+      turnLeft();
+      move();
+      putBall();
+      turnLeft();
+      move();
+      turnLeft();
+      turnLeft();
+      turnLeft();
+      move();
+      putBall();
+
+  - title: The Quick Brown Fox
+    source: Traditional typing practice sentence
+    text: |
+      The quick brown fox jumps over the lazy dog.
+
+  - title: Betty Botter
+    source: Traditional tongue twister
+    text: |
+      Betty Botter bought some butter,
+      But, she said, the butter's bitter.
+      If I put it in my batter,
+      It will make my batter bitter.
+      But a bit of better butter
+      Will make my batter better.
+      So she bought a bit of butter
+      Better than her bitter butter,
+      And she put it in her batter,
+      And her batter was not bitter.
+      So 'twas better Betty Botter
+      Bought a bit of better butter.
+
+  - title: Knock, Knock
+    source: Traditional joke
+    text: |
+      Knock, knock.
+      Who's there?
+      Banana.
+      Banana who?
+      Knock, knock.
+      Who's there?
+      Banana.
+      Banana who?
+      Knock, knock.
+      Who's there?
+      Orange.
+      Orange who?
+      Orange you glad I didn't say banana?
+
+  - title: The House That Jack Built
+    source: Traditional nursery rhyme
+    text: |
+      This is the house that Jack built.
+
+      This is the malt
+      That lay in the house that Jack built.
+
+      This is the rat
+      That ate the malt
+      That lay in the house that Jack built.
+
+      This is the cat
+      That killed the rat
+      That ate the malt
+      That lay in the house that Jack built.
+
+      This is the dog
+      That worried the cat
+      That killed the rat
+      That ate the malt
+      That lay in the house that Jack built.
+
+  - title: Row, Row, Row Your Boat
+    source: Traditional song, 1852
+    text: |
+      Row, row, row your boat,
+      Gently down the stream.
+      Merrily, merrily, merrily, merrily,
+      Life is but a dream.
+
+  - title: Dojo Warm-Up
+    source: Written for this page
+    text: |
+      Bow to the sensei, bow to the mat.
+      Kick, punch, block, and that is that.
+      Kick, punch, block, then kick once more.
+      Kick, punch, block, and sweep the floor.
+      Bow to the sensei, bow to the mat.
+      Kick, punch, block, and that is that.
+
+  - title: Aaaaaaaa!
+    source: The letter a, 100 times
+    text: |
+      aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
